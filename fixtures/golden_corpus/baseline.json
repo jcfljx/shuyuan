@@ -1,0 +1,551 @@
+{
+  "schema_version": 1,
+  "site_count": 15,
+  "gate_pass_rate": 1.0,
+  "target_pass_rates": {
+    "P0": 1.0,
+    "P1": 1.0,
+    "P2": 1.0,
+    "P3": 1.0
+  },
+  "known_fail_count": 0,
+  "regression_count": 0,
+  "noise_leak_rate": 0.0,
+  "avg_requests_http": 8.93,
+  "avg_requests_har": 1.0,
+  "field_accuracy_summary": {
+    "author": 1.0,
+    "content_clean": 1.0,
+    "content_contains": 1.0,
+    "cover": 1.0,
+    "name": 1.0,
+    "pagination": 1.0,
+    "search": 1.0,
+    "toc_first": 1.0,
+    "toc_last": 1.0
+  },
+  "sites": [
+    {
+      "site_id": "standard_static_novel",
+      "target_phase": "P0",
+      "mode": "http",
+      "is_negative_control": false,
+      "expected_verified": true,
+      "known_failure_codes": [],
+      "verified": true,
+      "passed": true,
+      "failure_codes": [],
+      "field_accuracy": {
+        "name": true,
+        "author": true,
+        "cover": true,
+        "toc_first": true,
+        "toc_last": true,
+        "content_contains": true,
+        "content_clean": true,
+        "search": true
+      },
+      "noise_leak": false,
+      "requests": 7,
+      "elapsed_ms": 187,
+      "extracted": {
+        "name": "星海拾遗",
+        "author": "林墨",
+        "cover": "https://static-std.golden.test/covers/101.jpg",
+        "second_name": "白鹭旧闻",
+        "toc_first": "第一章 归墟之始",
+        "toc_last": "第三章 静水观测厅",
+        "content_chars": 212,
+        "search_supported": true
+      },
+      "error": ""
+    },
+    {
+      "site_id": "table_gbk_search",
+      "target_phase": "P0",
+      "mode": "http",
+      "is_negative_control": false,
+      "expected_verified": true,
+      "known_failure_codes": [],
+      "verified": true,
+      "passed": true,
+      "failure_codes": [],
+      "field_accuracy": {
+        "name": true,
+        "author": true,
+        "toc_first": true,
+        "toc_last": true,
+        "content_contains": true,
+        "content_clean": true,
+        "search": true
+      },
+      "noise_leak": false,
+      "requests": 7,
+      "elapsed_ms": 156,
+      "extracted": {
+        "name": "星海拾遗",
+        "author": "林墨",
+        "cover": "",
+        "second_name": "白鹭旧闻",
+        "toc_first": "第一章 归墟之始",
+        "toc_last": "第三章 静水观测厅",
+        "content_chars": 212,
+        "search_supported": true
+      },
+      "error": ""
+    },
+    {
+      "site_id": "search_header_nav_empty",
+      "target_phase": "P0",
+      "mode": "http",
+      "is_negative_control": false,
+      "expected_verified": true,
+      "known_failure_codes": [],
+      "verified": true,
+      "passed": true,
+      "failure_codes": [],
+      "field_accuracy": {
+        "name": true,
+        "author": true,
+        "toc_first": true,
+        "toc_last": true,
+        "content_contains": true,
+        "content_clean": true,
+        "search": true
+      },
+      "noise_leak": false,
+      "requests": 8,
+      "elapsed_ms": 250,
+      "extracted": {
+        "name": "星海拾遗",
+        "author": "林墨",
+        "cover": "",
+        "second_name": "白鹭旧闻",
+        "toc_first": "第一章 归墟之始",
+        "toc_last": "第三章 静水观测厅",
+        "content_chars": 212,
+        "search_supported": false
+      },
+      "error": ""
+    },
+    {
+      "site_id": "volume_reverse_paginated_toc",
+      "target_phase": "P0",
+      "mode": "http",
+      "is_negative_control": false,
+      "expected_verified": true,
+      "known_failure_codes": [],
+      "verified": true,
+      "passed": true,
+      "failure_codes": [],
+      "field_accuracy": {
+        "name": true,
+        "author": true,
+        "toc_first": true,
+        "toc_last": true,
+        "content_contains": true,
+        "content_clean": true,
+        "search": true
+      },
+      "noise_leak": false,
+      "requests": 14,
+      "elapsed_ms": 234,
+      "extracted": {
+        "name": "星海拾遗",
+        "author": "林墨",
+        "cover": "",
+        "second_name": "白鹭旧闻",
+        "toc_first": "第一章 归墟之始",
+        "toc_last": "第六章 潮汐终章",
+        "content_chars": 212,
+        "search_supported": false
+      },
+      "error": ""
+    },
+    {
+      "site_id": "same_author_cross_book",
+      "target_phase": "P0",
+      "mode": "http",
+      "is_negative_control": true,
+      "expected_verified": true,
+      "known_failure_codes": [],
+      "verified": true,
+      "passed": true,
+      "failure_codes": [],
+      "field_accuracy": {
+        "name": true,
+        "author": true,
+        "toc_first": true,
+        "toc_last": true,
+        "content_contains": true,
+        "content_clean": true
+      },
+      "noise_leak": false,
+      "requests": 9,
+      "elapsed_ms": 140,
+      "extracted": {
+        "name": "星海拾遗",
+        "author": "沈砚",
+        "cover": "",
+        "second_name": "白鹭旧闻",
+        "toc_first": "第一章 归墟之始",
+        "toc_last": "第三章 静水观测厅",
+        "content_chars": 212
+      },
+      "error": ""
+    },
+    {
+      "site_id": "repeated_dialogue_content",
+      "target_phase": "P0",
+      "mode": "http",
+      "is_negative_control": true,
+      "expected_verified": true,
+      "known_failure_codes": [],
+      "verified": true,
+      "passed": true,
+      "failure_codes": [],
+      "field_accuracy": {
+        "name": true,
+        "author": true,
+        "toc_first": true,
+        "toc_last": true,
+        "content_contains": true,
+        "content_clean": true
+      },
+      "noise_leak": false,
+      "requests": 9,
+      "elapsed_ms": 139,
+      "extracted": {
+        "name": "星海拾遗",
+        "author": "林墨",
+        "cover": "",
+        "second_name": "白鹭旧闻",
+        "toc_first": "第一章 归墟之始",
+        "toc_last": "第三章 静水观测厅",
+        "content_chars": 218
+      },
+      "error": ""
+    },
+    {
+      "site_id": "h1_site_name",
+      "target_phase": "P1",
+      "mode": "http",
+      "is_negative_control": false,
+      "expected_verified": false,
+      "known_failure_codes": [
+        "NAME_MISMATCH_SITE_NAME",
+        "NAME_CONSTANT_ACROSS_BOOKS"
+      ],
+      "verified": true,
+      "passed": true,
+      "failure_codes": [],
+      "field_accuracy": {
+        "name": true,
+        "author": true,
+        "cover": true,
+        "toc_first": true,
+        "toc_last": true,
+        "content_contains": true,
+        "content_clean": true
+      },
+      "noise_leak": false,
+      "requests": 9,
+      "elapsed_ms": 157,
+      "extracted": {
+        "name": "星海拾遗",
+        "author": "林墨",
+        "cover": "https://h1-site.golden.test/covers/701.jpg",
+        "second_name": "白鹭旧闻",
+        "toc_first": "第一章 归墟之始",
+        "toc_last": "第三章 静水观测厅",
+        "content_chars": 212
+      },
+      "error": ""
+    },
+    {
+      "site_id": "og_meta_only",
+      "target_phase": "P1",
+      "mode": "http",
+      "is_negative_control": false,
+      "expected_verified": false,
+      "known_failure_codes": [
+        "AUTHOR_MISSING",
+        "NAME_MISMATCH",
+        "VERIFICATION_FAILED"
+      ],
+      "verified": true,
+      "passed": true,
+      "failure_codes": [],
+      "field_accuracy": {
+        "name": true,
+        "author": true,
+        "cover": true,
+        "toc_first": true,
+        "toc_last": true,
+        "content_contains": true,
+        "content_clean": true
+      },
+      "noise_leak": false,
+      "requests": 9,
+      "elapsed_ms": 139,
+      "extracted": {
+        "name": "星海拾遗",
+        "author": "林墨",
+        "cover": "https://og-only.golden.test/img/801.jpg",
+        "second_name": "白鹭旧闻",
+        "toc_first": "第一章 归墟之始",
+        "toc_last": "第三章 静水观测厅",
+        "content_chars": 212
+      },
+      "error": ""
+    },
+    {
+      "site_id": "cross_page_ad_noise",
+      "target_phase": "P1",
+      "mode": "http",
+      "is_negative_control": false,
+      "expected_verified": false,
+      "known_failure_codes": [
+        "CONTENT_HAS_AD_NOISE"
+      ],
+      "verified": true,
+      "passed": true,
+      "failure_codes": [],
+      "field_accuracy": {
+        "name": true,
+        "author": true,
+        "toc_first": true,
+        "toc_last": true,
+        "content_contains": true,
+        "content_clean": true
+      },
+      "noise_leak": false,
+      "requests": 9,
+      "elapsed_ms": 156,
+      "extracted": {
+        "name": "星海拾遗",
+        "author": "林墨",
+        "cover": "",
+        "second_name": "白鹭旧闻",
+        "toc_first": "第一章 归墟之始",
+        "toc_last": "第三章 静水观测厅",
+        "content_chars": 227
+      },
+      "error": ""
+    },
+    {
+      "site_id": "hidden_noise_spans",
+      "target_phase": "P1",
+      "mode": "http",
+      "is_negative_control": false,
+      "expected_verified": false,
+      "known_failure_codes": [
+        "CONTENT_HAS_HIDDEN_NOISE"
+      ],
+      "verified": true,
+      "passed": true,
+      "failure_codes": [],
+      "field_accuracy": {
+        "name": true,
+        "author": true,
+        "toc_first": true,
+        "toc_last": true,
+        "content_contains": true,
+        "content_clean": true
+      },
+      "noise_leak": false,
+      "requests": 9,
+      "elapsed_ms": 125,
+      "extracted": {
+        "name": "星海拾遗",
+        "author": "林墨",
+        "cover": "",
+        "second_name": "白鹭旧闻",
+        "toc_first": "第一章 归墟之始",
+        "toc_last": "第三章 静水观测厅",
+        "content_chars": 212
+      },
+      "error": ""
+    },
+    {
+      "site_id": "paginated_content",
+      "target_phase": "P1",
+      "mode": "http",
+      "is_negative_control": false,
+      "expected_verified": false,
+      "known_failure_codes": [
+        "NEXT_CONTENT_MISFIRE"
+      ],
+      "verified": true,
+      "passed": true,
+      "failure_codes": [],
+      "field_accuracy": {
+        "name": true,
+        "author": true,
+        "toc_first": true,
+        "toc_last": true,
+        "content_contains": true,
+        "content_clean": true,
+        "pagination": true
+      },
+      "noise_leak": false,
+      "requests": 11,
+      "elapsed_ms": 156,
+      "extracted": {
+        "name": "星海拾遗",
+        "author": "林墨",
+        "cover": "",
+        "second_name": "白鹭旧闻",
+        "toc_first": "第一章 归墟之始",
+        "toc_last": "第三章 静水观测厅",
+        "content_chars": 172,
+        "next_content_url": "https://paged-ch.golden.test/book/1101/1_2.html"
+      },
+      "error": ""
+    },
+    {
+      "site_id": "search_302_exact",
+      "target_phase": "P2",
+      "mode": "http",
+      "is_negative_control": false,
+      "expected_verified": false,
+      "known_failure_codes": [
+        "SEARCH_302_UNHANDLED"
+      ],
+      "verified": true,
+      "passed": true,
+      "failure_codes": [],
+      "field_accuracy": {
+        "name": true,
+        "author": true,
+        "toc_first": true,
+        "toc_last": true,
+        "content_contains": true,
+        "content_clean": true,
+        "search": true
+      },
+      "noise_leak": false,
+      "requests": 9,
+      "elapsed_ms": 172,
+      "extracted": {
+        "name": "星海拾遗",
+        "author": "林墨",
+        "cover": "",
+        "second_name": "白鹭旧闻",
+        "toc_first": "第一章 归墟之始",
+        "toc_last": "第三章 静水观测厅",
+        "content_chars": 212,
+        "search_supported": true
+      },
+      "error": ""
+    },
+    {
+      "site_id": "har_xhr_json_api",
+      "target_phase": "P2",
+      "mode": "har",
+      "is_negative_control": false,
+      "expected_verified": false,
+      "known_failure_codes": [
+        "ANALYSIS_ERROR",
+        "HAR_XHR_UNEXTRACTED"
+      ],
+      "verified": true,
+      "passed": true,
+      "failure_codes": [],
+      "field_accuracy": {
+        "name": true,
+        "author": true,
+        "cover": true,
+        "toc_first": true,
+        "toc_last": true,
+        "content_contains": true,
+        "content_clean": true,
+        "search": true
+      },
+      "noise_leak": false,
+      "requests": 1,
+      "elapsed_ms": 47,
+      "extracted": {
+        "name": "潮汐灯塔手记",
+        "author": "陆青川",
+        "cover": "https://spa-api.golden.test/img/301.jpg",
+        "second_name": "风起青岚",
+        "toc_first": "第一章 暮色港湾",
+        "toc_last": "第三章 顶层透镜室",
+        "content_chars": 197,
+        "search_supported": true
+      },
+      "error": ""
+    },
+    {
+      "site_id": "tailwind_atomic_cards",
+      "target_phase": "P3",
+      "mode": "http",
+      "is_negative_control": false,
+      "expected_verified": false,
+      "known_failure_codes": [],
+      "verified": true,
+      "passed": true,
+      "failure_codes": [],
+      "field_accuracy": {
+        "name": true,
+        "author": true,
+        "cover": true,
+        "toc_first": true,
+        "toc_last": true,
+        "content_contains": true,
+        "content_clean": true,
+        "search": true
+      },
+      "noise_leak": false,
+      "requests": 7,
+      "elapsed_ms": 187,
+      "extracted": {
+        "name": "星海拾遗",
+        "author": "林墨",
+        "cover": "https://tailwind-cards.golden.test/img/1301.jpg",
+        "second_name": "白鹭旧闻",
+        "toc_first": "第一章 归墟之始",
+        "toc_last": "第三章 静水观测厅",
+        "content_chars": 212,
+        "search_supported": true
+      },
+      "error": ""
+    },
+    {
+      "site_id": "dirty_home_h3_tagcloud_login_search",
+      "target_phase": "P0",
+      "mode": "http",
+      "is_negative_control": false,
+      "expected_verified": true,
+      "known_failure_codes": [],
+      "verified": true,
+      "passed": true,
+      "failure_codes": [],
+      "field_accuracy": {
+        "name": true,
+        "author": true,
+        "cover": true,
+        "toc_first": true,
+        "toc_last": true,
+        "content_contains": true,
+        "content_clean": true,
+        "search": true
+      },
+      "noise_leak": false,
+      "requests": 8,
+      "elapsed_ms": 1092,
+      "extracted": {
+        "name": "星海拾遗",
+        "author": "林墨",
+        "cover": "https://dirty-home-tagcloud.golden.test/img/1401.jpg",
+        "second_name": "白鹭旧闻",
+        "toc_first": "第一章 归墟之始",
+        "toc_last": "第三章 静水观测厅",
+        "content_chars": 223,
+        "search_supported": false
+      },
+      "error": ""
+    }
+  ]
+}

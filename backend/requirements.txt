@@ -1,0 +1,16 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+httpx==0.28.1
+beautifulsoup4==4.12.3
+lxml==5.3.0
+pydantic==2.10.4
+python-multipart==0.0.20
+charset-normalizer==3.4.0
+
+# tests
+pytest==8.3.4
+pytest-asyncio==0.25.0
+
+# optional: browser rendering for dynamic pages
+# after install run: playwright install chromium
+# playwright==1.49.0

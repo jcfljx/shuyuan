@@ -1,0 +1,25 @@
+{
+  "name": "legado-source-generator-ui",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "2.3.2",
+    "element-plus": "2.13.0",
+    "pinia": "3.0.4",
+    "vue": "3.5.26",
+    "vue-router": "4.6.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "5.2.4",
+    "typescript": "5.7.3",
+    "vite": "6.4.2",
+    "vue-tsc": "2.2.12"
+  }
+}

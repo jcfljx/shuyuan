@@ -1,0 +1,59 @@
+[
+  {
+    "bookSourceUrl": "http://127.0.0.1:18080",
+    "bookSourceName": "星海书阁（自动生成）",
+    "bookSourceGroup": "智能生成",
+    "bookSourceType": 0,
+    "bookUrlPattern": "http://127.0.0.1:18080/book/\\d+/",
+    "customOrder": 0,
+    "enabled": true,
+    "enabledExplore": true,
+    "header": "{\"User-Agent\": \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36\", \"Accept-Language\": \"zh-CN,zh;q=0.9\", \"Referer\": \"http://127.0.0.1:18080/\"}",
+    "searchUrl": "http://127.0.0.1:18080/search?type=all&q={{key}}",
+    "exploreUrl": "[{\"title\": \"排行榜\", \"url\": \"http://127.0.0.1:18080/rank\"}, {\"title\": \"玄幻小说\", \"url\": \"http://127.0.0.1:18080/category/1\"}, {\"title\": \"修真小说\", \"url\": \"http://127.0.0.1:18080/category/2\"}, {\"title\": \"都市小说\", \"url\": \"http://127.0.0.1:18080/category/3\"}, {\"title\": \"历史小说\", \"url\": \"http://127.0.0.1:18080/category/4\"}, {\"title\": \"完本小说\", \"url\": \"http://127.0.0.1:18080/finished\"}]",
+    "ruleSearch": {
+      "bookList": "div.book-list > div.book-item",
+      "name": "div.book-info h3.book-title a@text",
+      "author": "div.book-info p.book-author@text##作者\\s*[:：]\\s*",
+      "intro": "div.book-info p.book-intro@text",
+      "kind": "div.book-info p.book-category@text##(?:分类|类别|类型)\\s*[:：]\\s*",
+      "coverUrl": "a.cover img@src",
+      "lastChapter": "div.book-info p.book-latest a@text",
+      "bookUrl": "div.book-info h3.book-title a@href"
+    },
+    "ruleExplore": {
+      "bookList": "div.book-list > div.book-item",
+      "name": "div.book-info h3.book-title a@text",
+      "author": "div.book-info p.book-author@text##作者\\s*[:：]\\s*",
+      "intro": "div.book-info p.book-intro@text",
+      "kind": "div.book-info p.book-category@text##(?:分类|类别|类型)\\s*[:：]\\s*",
+      "coverUrl": "a.cover img@src",
+      "lastChapter": "div.book-info p.book-latest a@text",
+      "bookUrl": "div.book-info h3.book-title a@href"
+    },
+    "ruleBookInfo": {
+      "name": "h1.book-name@text",
+      "author": "p.book-author@text##作者\\s*[:：]\\s*",
+      "intro": "div.book-intro@text##^(?:内容)?简介\\s*[:：]\\s*",
+      "kind": "p.book-category@text##(?:分类|类别|类型)\\s*[:：]\\s*",
+      "coverUrl": "div.book-cover img@src",
+      "lastChapter": ".latest-chapter a@text",
+      "tocUrl": "a.toc-link@href",
+      "wordCount": "p.book-word-count@text##(?:字数|总字数)\\s*[:：]\\s*"
+    },
+    "ruleToc": {
+      "chapterList": "ul.chapter-list > li",
+      "chapterName": "a@text",
+      "chapterUrl": "a@href"
+    },
+    "ruleContent": {
+      "content": "#content@html##(?:请记住本站[^\\n]{0,40}|(本站|本书)域名[^\\n]{0,40})",
+      "title": "h1.chapter-title@text",
+      "nextContentUrl": "a.next-page@href"
+    },
+    "bookSourceComment": "由「智能书源生成器」自动生成。\n目标阅读版本: 3.25（字段按官方数据模型核对，未做真实 APP 导入测试）。\n生成时间: 2026-12-08 22:40:12 +0800\n分析站点: http://127.0.0.1:18080/\n本地验证: passed（本地规则模拟，不等于 APP 内实测）\n请遵守目标网站的服务条款与版权规定，仅用于公开可访问内容的个人阅读。",
+    "lastUpdateTime": 1796740812686,
+    "respondTime": 180000,
+    "weight": 0
+  }
+]

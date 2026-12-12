@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+pylibs/
+.test-data/
+data/app.log*
+data/cache/
+data/backups/
+data/legado_generator.db
+data/legado_generator.db-*
+data/settings.json
+data/secrets.json
+data/runtime.json
+*.db
+*.env
+!.env.example
+
+# 个人导出书源与本地辅助缓存
+exports/
+.memsearch/
+
+# 前端
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# 本地临时文件
+.tmp/
+.npm-cache/
+*.log
+build/
+dist/
+.exe-test-data*/
+/Inno Setup 7/
+
+# 编辑器
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

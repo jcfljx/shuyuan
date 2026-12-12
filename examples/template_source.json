@@ -1,0 +1,48 @@
+[
+  {
+    "bookSourceUrl": "https://example.com",
+    "bookSourceName": "示例书源（请替换）",
+    "bookSourceGroup": "手写示例",
+    "bookSourceType": 0,
+    "bookUrlPattern": "https://example.com/book/\\d+/",
+    "customOrder": 0,
+    "enabled": true,
+    "enabledExplore": false,
+    "header": "{\"User-Agent\":\"Mozilla/5.0\"}",
+    "searchUrl": "https://example.com/search?q={{key}}",
+    "ruleSearch": {
+      "bookList": "div.book-list > div.book-item",
+      "name": "h3.book-title a@text",
+      "author": "p.book-author@text##作者\\s*[:：]\\s*",
+      "intro": "p.book-intro@text",
+      "kind": "p.book-category@text##分类\\s*[:：]\\s*",
+      "lastChapter": "p.book-latest a@text",
+      "bookUrl": "h3.book-title a@href",
+      "coverUrl": "a.cover img@src"
+    },
+    "ruleBookInfo": {
+      "name": "h1.book-name@text",
+      "author": "p.book-author@text##作者\\s*[:：]\\s*",
+      "intro": "div.book-intro@text##^简介\\s*[:：]\\s*",
+      "kind": "p.book-category@text##分类\\s*[:：]\\s*",
+      "lastChapter": "p.latest-chapter a@text",
+      "coverUrl": "div.book-cover img@src",
+      "tocUrl": "a.toc-link@href",
+      "wordCount": "p.book-word-count@text##字数\\s*[:：]\\s*"
+    },
+    "ruleToc": {
+      "chapterList": "ul.chapter-list > li",
+      "chapterName": "a@text",
+      "chapterUrl": "a@href"
+    },
+    "ruleContent": {
+      "content": "#content@html",
+      "title": "h1.chapter-title@text",
+      "nextContentUrl": "a.next-page@href"
+    },
+    "bookSourceComment": "手写模板：请把 example.com 与选择器替换为目标网站真实结构。字段来自 Legado 官方数据模型。",
+    "lastUpdateTime": 0,
+    "respondTime": 180000,
+    "weight": 0
+  }
+]
