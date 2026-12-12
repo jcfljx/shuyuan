@@ -63,12 +63,16 @@
 
 ## 快速开始
 
-### 方式零：直接下载 Windows 便携版（推荐普通用户）
+### 方式零：直接下载 Windows 安装包（推荐普通用户）
 
-前往本仓库右侧 **Releases** 下载 `智能书源生成器-便携版.zip`，解压后双击 `启动.bat` 即可直接打开原生桌面窗口使用，无需安装 Python 或 Node.js。
+前往本仓库右侧 **Releases** 下载最新版 Windows 安装包：
+- **标准安装版（推荐）**：`智能书源生成器-安装包-0.4.1.exe`（约 46 MB，双击按向导安装，自动创建桌面快捷方式，支持一键卸载，升级不丢个人书源库）
+- **免安装便携版**：`智能书源生成器-便携版.zip`（解压后双击 `启动.bat` 即可运行）
+
+无需安装 Python 或 Node.js，点开直接进入原生桌面窗口。
 
 - EXE 未签名，Windows SmartScreen 提示时选择“更多信息 → 仍要运行”
-- 自行重新构建便携版：`scripts/build_exe.ps1`，详见 [packaging/README.md](packaging/README.md)
+- 自行重新构建安装包/便携版：`scripts/build_installer.ps1` / `scripts/build_exe.ps1`，详见 [packaging/README.md](packaging/README.md)
 
 ### 方式一：Windows 一键启动（源码运行）
 
